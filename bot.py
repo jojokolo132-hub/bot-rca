@@ -955,4 +955,4 @@ async def twoff(interaction: discord.Interaction):
     await interaction.response.send_message("Canal trancado com sucesso!", ephemeral=True)
 
 
-bot.run("")
+bot.run("MTU4NDkxNzQwOTc3NTYxNjE1NQ.GmUQYK.S2IXPgFXxypPlZ11IaMdZ8Cmh1JyFw5ofFofeg")
